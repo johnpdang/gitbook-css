@@ -2,6 +2,7 @@
 
 |                                                                                                                                                                     |          |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| [Let CSS figure out the layout](https://daily.dev/posts/let-css-figure-out-the-layout-qitmoznl1)                                                                    | 11/14/26 |
 | [Native masonry layouts with CSS grid lanes](https://piccalil.li/blog/native-masonry-layouts-with-css-grid-lanes/?via=dailydev)                                     | 10/25/26 |
 | [How Websites Were Built Before Flexbox and Grid](https://www.jstools.space/blog/css-before-flexbox/?via=dailydev)                                                  | 8/3/26   |
 | [writing-mode](https://css-tricks.com/almanac/properties/w/writing-mode/?ref=dailydev)                                                                              | 7/22/26  |
