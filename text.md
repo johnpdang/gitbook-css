@@ -2,6 +2,7 @@
 
 |                                                                                                                                                          |          |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| [Strings in text-overflow: A Win for Truncated Text](https://daily.dev/posts/strings-in-text-overflow-a-win-for-truncated-text-5nnb9tlae)                | 12/6/26  |
 | [117 CSS text effects & animations](https://text-effects.colorion.co/?via=dailydev)                                                                      | 10/19/26 |
 | [When a Site Blocks Text Selection](https://danielabaron.me/blog/when-a-site-blocks-text-selection/?via=dailydev)                                        | 10/11/26 |
 | [neat-annotations](https://neat-annotations.syabro.com/?via=dailydev#installation)                                                                       | 9/23/26  |
