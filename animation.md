@@ -2,6 +2,7 @@
 
 |                                                                                                                                                                                                                                                 |          |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| [Configurable spring animations in pure CSS with CSS Mixins](https://www.bram.us/2026/12/19/configurable-spring-animations-in-pure-css-with-css-mixins/?via=dailydev)                                                                           | 12/20/26 |
 | [Entry Animations with CSS @starting-style](https://dev.to/salehmubashar/entry-animations-with-css-starting-style-4b13?via=dailydev)                                                                                                            | 10/5/26  |
 | [The most fun I've had with CSS in a while thanks to offset-path](https://daily.dev/posts/the-most-fun-i-ve-had-with-css-in-a-while-thanks-to-offset-path-rfuyozi58)                                                                            | 7/16/26  |
 | [How to create awesome staggered animations in CSS](https://blog.logrocket.com/css-staggered-animations?ref=dailydev)                                                                                                                           | 7/14/26  |
